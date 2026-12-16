@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "surajclient",
+  "version": "${version}",
+  "name": "Suraj Client",
+  "description": "A custom Minecraft client-side Fabric mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.suraj.client.SurajClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
